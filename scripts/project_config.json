@@ -1,0 +1,46 @@
+{
+  "source_template": "/Users/aa/Desktop/RN/LoRa/MKLoRaWANMTE",
+  "target_dir": "/Users/aa/Desktop/RN/LoRa/MKLoRaWANMT",
+  "native_sdk_path": "/Users/aa/Desktop/MKLoRaApp/Modules/MKLoRaWAN-MT/MKLoRaWAN-MT/Classes/SDK",
+  "native_assets_path": "/Users/aa/Desktop/MKLoRaApp/Modules/MKLoRaWAN-MT/MKLoRaWAN-MT/Assets",
+  "from": {
+    "rn_project": "MKLoRaWANMTE",
+    "native_module": "MKLoRaWAN-MTE",
+    "display_name": "MKLoRaWAN-MTE",
+    "display_name_us": "MKLoRaWAN_MTE",
+    "sdk_prefix": "MKMU",
+    "moko_prefix": "MokoMU",
+    "task_prefix": "mk_mu_",
+    "api_prefix": "mu",
+    "android_package": "com.mklorawanmu",
+    "password_key": "mk_mu_passwordKey",
+    "task_adopter_file": "MKMUTaskAdopter",
+    "native_class": "MKMUNative",
+    "dfu_class": "MKMUDfu"
+  },
+  "to": {
+    "rn_project": "MKLoRaWANMT",
+    "native_module": "MKLoRaWAN-MT",
+    "display_name": "LW008-MT",
+    "display_name_us": "LW008_MT",
+    "sdk_prefix": "MKMT",
+    "moko_prefix": "MokoMT",
+    "task_prefix": "mk_mt_",
+    "api_prefix": "mt",
+    "android_package": "com.mklorawanmt",
+    "password_key": "mk_mt_passwordKey",
+    "task_adopter_file": "MKMTTaskAdopter",
+    "native_class": "MKMTNative",
+    "dfu_class": "MKMTDfu"
+  },
+  "extra_file_renames": {
+    "muMsbApi.ts": "mtMsbApi.ts"
+  },
+  "options": {
+    "run_generators": true,
+    "npm_install": false,
+    "pod_install": false,
+    "copy_native_assets": true,
+    "copy_template_assets": true
+  }
+}
