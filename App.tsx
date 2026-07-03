@@ -5,7 +5,7 @@ import {SafeAreaProvider} from 'react-native-safe-area-context';
 import {RootSiblingParent} from 'react-native-root-siblings';
 import {LoadingProvider} from './src/components/Loading';
 import {store} from './src/store';
-import AppNavigator from './src/navigation/AppNavigator';
+import BLETestScreen from './src/screens/BLETestScreen';
 import {NAVBAR_COLOR} from './src/theme/colors';
 
 function App(): React.JSX.Element {
@@ -19,7 +19,7 @@ function App(): React.JSX.Element {
               backgroundColor={NAVBAR_COLOR}
               translucent={false}
             />
-            <AppNavigator />
+            <BLETestScreen />
           </LoadingProvider>
         </SafeAreaProvider>
       </RootSiblingParent>
